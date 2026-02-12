@@ -1,0 +1,8 @@
+{
+  "name": "Sterling Health - Premium Doctor Website",
+  "description": "A pixel-perfect, modern healthcare website for a single doctor featuring glassmorphic UI, booking systems, and health insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
